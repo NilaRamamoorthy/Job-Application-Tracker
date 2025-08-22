@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h2>Job Application Form</h2>
+    <form method="POST" action="{{ url_for('submit_application') }}">
+        <p><b>Name:</b> <input type="text" name="name" required></p>
+        <p><b>Email:</b> <input type="email" name="email" required></p>
+        <p><b>Position:</b> 
+            <select name="position">
+                <option value="Python">Python Developer</option>
+                <option value="Flask">Flask Developer</option>
+                <option value="Frontend">Frontend Developer</option>
+            </select>
+        </p>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
